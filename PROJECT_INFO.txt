@@ -1,0 +1,8 @@
+سكينة - Android Java
+Package: com.sajid.sakina
+Breathing: inhale 4s, hold 2s, exhale 6s.
+Manual muscle selection: jaw, chest, arms, legs/feet.
+Selected muscle remains active; the app never advances to another muscle automatically.
+Each cycle: gentle tension 5s, release 10s, repeated for the selected muscle until the user changes it.
+Illustrative image assets included for each muscle group.
+Daily reminder notifications with user-selected time.
